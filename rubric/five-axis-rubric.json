@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "scale": { "min": 0, "max": 100, "axis_max": 20 },
+  "axes": [
+    {
+      "key": "horizon_geometry",
+      "label": "Horizon & Geometry",
+      "max": 20,
+      "criteria": "Level horizons, vertical building alignment, perspective distortion."
+    },
+    {
+      "key": "composition_balance",
+      "label": "Composition Balance",
+      "max": 20,
+      "criteria": "Subject placement, leading lines, framing margin, visual hierarchy."
+    },
+    {
+      "key": "scene_cleanliness",
+      "label": "Scene Cleanliness",
+      "max": 20,
+      "criteria": "Absence of distracting passersby, stray trash, wires, or awkward edge cuts."
+    },
+    {
+      "key": "lighting_tone",
+      "label": "Lighting & Tone",
+      "max": 20,
+      "criteria": "Exposure balance, backlit subject visibility, highlight retention, white balance."
+    },
+    {
+      "key": "overall_polish",
+      "label": "Overall Polish",
+      "max": 20,
+      "criteria": "Focus sharpness, micro-contrast, color harmony, finished visual cohesion."
+    }
+  ],
+  "grades": [
+    { "grade": "S+", "min": 92 },
+    { "grade": "S", "min": 85 },
+    { "grade": "A", "min": 75 },
+    { "grade": "B", "min": 65 },
+    { "grade": "C", "min": 50 },
+    { "grade": "D", "min": 0 }
+  ],
+  "voices": ["editorial", "roast", "praise"]
+}

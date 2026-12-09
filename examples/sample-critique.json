@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "horizon_geometry": 14,
+    "composition_balance": 17,
+    "scene_cleanliness": 13,
+    "lighting_tone": 16,
+    "overall_polish": 17
+  },
+  "upgrade_ceiling": 91,
+  "top_issues": [
+    "3-degree clockwise horizon tilt",
+    "Two background tourists overlapping the left subject shoulder"
+  ],
+  "voices": {
+    "editorial": "Strong golden-hour color and natural subject placement give this frame real potential. Leveling the skyline by ~3 degrees and clearing the two passersby behind the left shoulder will immediately lift it into keeper territory.",
+    "roast": "The ocean is slowly draining off the right side of the frame and the guy in the neon backpack behind you is stealing all the focus—great light, though.",
+    "praise": "The warm late-afternoon rim light and relaxed framing make this feel candid and memorable rather than overly staged."
+  }
+}
