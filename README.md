@@ -71,3 +71,14 @@ This rubric powers the browser photography workflow at **[SwipeLumi](https://swi
 ## License
 
 MIT © [SwipeLumi](https://swipelumi.com/)
+
+---
+
+## Companion iPhone Cleanup Guides & Walkthrough
+
+Built alongside the **SwipeLumi** 100% on-device photo organizer ([iOS App Store](https://apps.apple.com/us/app/id6843859964) · [Web Studio](https://swipelumi.com/tools/)):
+
+- **Duplicate & Burst Cleanup Playbook (iOS 17–26 + Client-Side Storage Estimator):** [How to Delete Duplicate Photos on iPhone (2026)](https://swipelumi.com/blog/007-delete-duplicate-burst-photos-iphone/)
+- **27-Second Live iOS Workflow Walkthrough:** [Watch on YouTube Shorts](https://youtube.com/shorts/9iQuRt-_1Xc)
+- **4-Bucket Storage Recovery Guide:** [How to Free Up Space on iPhone (2026)](https://swipelumi.com/blog/020-iphone-storage-full-clean-screenshots-videos-safely/)
+- **Japanese AI Photo Critique & Guides:** [無料 AI写真採点・写真評価サイト (/ja/tools/photo-critique/)](https://swipelumi.com/ja/tools/photo-critique/) · [AI写真採点で高得点を狙うコツ](https://swipelumi.com/blog/022-ai-photo-critique-score-tips-ja/)
